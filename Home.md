@@ -96,7 +96,7 @@
 <h1 id="EXAMPLES">EXAMPLES</h1>
 
 <pre><code>    perl jac2dat.pl 190117_181213-1_1200s.jac -fmts=dat,xlsx -nopause
-    perl jac2dat.pl -all -fmts=all -det=detector.j2d</code></pre>
+    perl jac2dat.pl -all -fmts=all -det=det_fitted.j2d</code></pre>
 
 <h1 id="REQUIREMENTS">REQUIREMENTS</h1>
 
