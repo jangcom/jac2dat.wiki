@@ -50,7 +50,7 @@
                 channels, gamma energies, peak FWHMs, peak efficiencies,
                 counts, count per second (cps), gammas, and
                 gamma per second (gps) are stored.
-    - Other data formats include tex, csv, xlsx, json, and yaml.</code></pre>
+    - Other supported data formats include tex, csv, xlsx, json, and yaml.</code></pre>
 
 <h1 id="OPTIONS">OPTIONS</h1>
 
@@ -95,8 +95,9 @@
 
 <h1 id="EXAMPLES">EXAMPLES</h1>
 
-<pre><code>    perl jac2dat.pl 190117_181213-1_1200s.jac -fmts=dat,xlsx -nopause
-    perl jac2dat.pl -all -fmts=all -det=det_fitted.j2d</code></pre>
+<pre><code>    perl jac2dat.pl 1200s.jac -fmts=dat,xlsx -nopause
+    perl jac2dat.pl -all -fmts=all -det=det_fitted.j2d
+    perl jac2dat.pl sample_rand.jac -nopause</code></pre>
 
 <h1 id="REQUIREMENTS">REQUIREMENTS</h1>
 
