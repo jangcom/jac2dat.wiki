@@ -17,6 +17,7 @@
   <li><a href="#OPTIONS">OPTIONS</a></li>
   <li><a href="#EXAMPLES">EXAMPLES</a></li>
   <li><a href="#REQUIREMENTS">REQUIREMENTS</a></li>
+  <li><a href="#SEE-ALSO">SEE ALSO</a></li>
   <li><a href="#AUTHOR">AUTHOR</a></li>
   <li><a href="#COPYRIGHT">COPYRIGHT</a></li>
   <li><a href="#LICENSE">LICENSE</a></li>
@@ -103,6 +104,10 @@
 
 <pre><code>    Perl 5
         Text::CSV, Excel::Writer::XLSX, JSON, YAML</code></pre>
+
+<h1 id="SEE-ALSO">SEE ALSO</h1>
+
+<p><a href="https://github.com/jangcom/jac2dat">jac2dat on GitHub</a></p>
 
 <h1 id="AUTHOR">AUTHOR</h1>
 
