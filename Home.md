@@ -32,8 +32,8 @@
 <h1 id="SYNOPSIS">SYNOPSIS</h1>
 
 <pre><code>    perl jac2dat.pl [jac_files ...] [--all] [--det=det_file]
-                    [--dat_fmts=ext ...] [--dat_path=path]
-                    [--dat_prepend=flag] [--dat_append=flag]
+                    [--out_fmts=ext ...] [--out_path=path]
+                    [--out_prepend=flag] [--out_append=flag]
                     [--nofm] [--nopause]</code></pre>
 
 <h1 id="DESCRIPTION">DESCRIPTION</h1>
@@ -65,14 +65,14 @@
         All .jac/.jca files in the current working directory will be converted.
 
     --detector=det_file (short: --det)
-        A file containing conversion formulas of a detector
-        such as channel-to-energy and channel-to-FWHM formulas.
+        A file containing conversion functions of a detector
+        such as channel-to-energy and channel-to-FWHM functions.
         Key-value pairs contained in this file take precedence
-        over the predefined formulas.
+        over the predefined functions.
         Refer to the sample file &#39;detector.j2d&#39; for the syntax.
 
-    --dat_fmts=ext ... (short: --fmts, default: dat)
-        Data formats. Multiple formats are separated by the comma (,).
+    --out_fmts=ext ... (short: --fmts, default: dat)
+        Output formats. Multiple formats are separated by the comma (,).
         all
             All of the following ext&#39;s.
         dat
@@ -88,13 +88,13 @@
         yaml
             YAML
 
-    --dat_path=path (short: --path, default: current working directory)
-        The path in which the converted data files will be stored.
+    --out_path=path (short: --path, default: current working directory)
+        The output path.
 
-    --dat_prepend=flag (short: --prep, default: empty)
+    --out_prepend=flag (short: --prep, default: empty)
         A flag to be prepended to the names of output files.
 
-    --dat_append=flag (short: --app, default: empty)
+    --out_append=flag (short: --app, default: empty)
         A flag to be appended to the names of output files.
 
     --nofm
@@ -105,9 +105,9 @@
 
 <h1 id="EXAMPLES">EXAMPLES</h1>
 
-<pre><code>    perl jac2dat.pl 1200s.jac --fmts=dat,xlsx --nopause
-    perl jac2dat.pl --all --fmts=all --det=det_fitted.j2d
-    perl jac2dat.pl sample_rand.jac --nopause</code></pre>
+<pre><code>    perl jac2dat.pl lt1200s.jac --fmts=dat,xlsx
+    perl jac2dat.pl ./samples/sample_rand.jac --det=./j2d/det_fitted.j2d
+    perl jac2dat.pl ./samples/sample_rand.jac --nopause</code></pre>
 
 <h1 id="REQUIREMENTS">REQUIREMENTS</h1>
 
